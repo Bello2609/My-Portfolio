@@ -14,16 +14,18 @@ export default function Header() {
           <div className={styles.text}>
             <div className={styles.textI}>
               <div className={styles.gradientText}>
-                <h1>Software</h1>
+                <h1>Professional</h1>
+                <h1>Software Engineer</h1>
 
                 <h1>
-                  Engineer<span>.</span>
+                  in Nigeria<span>.</span>
                 </h1>
               </div>
 
               <p>
-                I like to craft solid and scalable software products with great
-                user experiences.
+                I help businesses, startups, and entrepreneurs build scalable websites,
+                 web applications, mobile applications, APIs, and custom software solutions.
+                  Delivering modern digital experiences for clients in Nigeria and worldwide.
               </p>
             </div>
 

@@ -4,16 +4,14 @@ import { useRouter } from 'next/router';
 //
 import Footer from 'components/general/Footer';
 import Navbar from 'components/general/Navbar';
+import PersonSchema from 'components/PersonSchema';
+
 
 export default function Layout(props: any) {
   const { children, ...customMeta } = props;
   const router = useRouter();
   const meta = {
-    description: `website developer, web application developer, website designer, 
-    React developer, Node.js engineer, freelance software developer, javascript developer,
-    Software Engineer, Web Developer, Full Stack Developer, Backend Developer, Frontend Developer,
-    Mobile App Developer, Application Developer, API Integration
-    `,
+    description: "Bello Hadi is a software engineer specializing in web development, mobile applications, backend engineering, APIs, and custom software solutions in Nigeria and worldwide.",
     image: 'https://bellohadi.vercel.app/meta/meta-bello.jpg',
     type: 'website',
     ...customMeta,
@@ -29,7 +27,7 @@ export default function Layout(props: any) {
         <meta name="robots" content="follow, index" />
         <meta
           name="keyword"
-          content="Bello Hadi Dolapo, Bello Hadi, Portfolio, Freelance Full-Stack Software Engineer"
+          content='"Software Developer in Nigeria","Full Stack Developer Nigeria", "Website Developer Nigeria", "Freelance Software Engineer", "React Developer", "Node.js Developer", "Backend Developer", "Mobile App Developer"'
         />
         <meta name="author" content="Bello Hadi - Freelance Full-Stack Software Engineer" />
         <meta content={meta.description} name="description" />
@@ -72,7 +70,7 @@ export default function Layout(props: any) {
           href="/favicon.svg"
         />
       </Head>
-
+      <PersonSchema />
       <Navbar />
       {children}
       <Footer />
