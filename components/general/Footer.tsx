@@ -4,6 +4,14 @@ import styles from './styles/footer.module.scss';
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { FaSquareUpwork } from "react-icons/fa6";
 import { SiFiverr } from "react-icons/si";
+import type { ComponentType } from 'react';
+
+const TwitterIcon = FaTwitter as unknown as ComponentType;
+const GithubIcon = FaGithub as unknown as ComponentType;
+const LinkedinIcon = FaLinkedin as unknown as ComponentType;
+const UpworkIcon = FaSquareUpwork as unknown as ComponentType;
+const FiverrIcon = SiFiverr as unknown as ComponentType;
+
 export default function Footer() {
   const Year = new Date().getFullYear();
 
@@ -21,8 +29,8 @@ export default function Footer() {
               <li>
                 <a
                   href="https://medium.com/@hadibello"
-                  target="_blanket"
-                  rel="noopener"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   medium.com/@hadibello
                 </a>
@@ -38,14 +46,14 @@ export default function Footer() {
               <li>
                 <a
                   href="https://github.com/bello2609"
-                  target="_blanket"
-                  rel="noopener"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   My Shelf
                 </a>
               </li>
               <li>
-                <a href="/files/resume.pdf" target="_blanket" rel="noopener">
+                <a href="/files/resume.pdf" target="_blank" rel="noopener noreferrer">
                   My Résumé
                 </a>
               </li>
@@ -60,46 +68,46 @@ export default function Footer() {
             <li>
               <a
                 href="https://twitter.com/alliendeveloper"
-                target="_blanket"
-                rel="noopener"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaTwitter />
+                <TwitterIcon />
               </a>
             </li>
             <li>
               <a
                 href="https://github.com/bello2609"
-                target="_blanket"
-                rel="noopener"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaGithub />
+                <GithubIcon />
               </a>
             </li>
             <li>
               <a
                 href="https://www.linkedin.com/in/bellohadi/"
-                target="_blanket"
-                rel="noopener"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaLinkedin />
+                <LinkedinIcon />
               </a>
             </li>
             <li>
               <a
                 href="https://www.upwork.com/freelancers/~01948503603d5977d0"
-                target="_blanket"
-                rel="noopener"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaSquareUpwork />
+                <UpworkIcon />
               </a>
             </li>
             <li>
               <a
                 href="https://www.fiverr.com/s/Q75qLR2"
-                target="_blanket"
-                rel="noopener"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <SiFiverr />
+                <FiverrIcon />
               </a>
             </li>
           </ul>

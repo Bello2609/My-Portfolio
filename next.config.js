@@ -7,11 +7,6 @@ module.exports = {
       'pbs.twimg.com', // Twitter Profile Picture
     ],
   },
-  experimental: {
-    fontLoaders: [
-      { loader: '@next/font/google', options: { subsets: ['latin'] } },
-    ],
-  },
   async headers() {
     return [
       {

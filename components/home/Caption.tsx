@@ -1,10 +1,11 @@
+import React from 'react';
+
 //Basic styles import
 import styles from './styles/caption.module.scss';
 
 export default function Caption() {
   return (
-    <>
-      <section className={styles.caption}>
+    <section className={styles.caption}>
         <div className={styles.captionWrapper}>
           <div className={styles.capture}>
             <article className={styles.captureText}>
@@ -57,7 +58,6 @@ export default function Caption() {
             </a>
           </div>
         </div>
-      </section>
-    </>
+    </section>
   );
 }
